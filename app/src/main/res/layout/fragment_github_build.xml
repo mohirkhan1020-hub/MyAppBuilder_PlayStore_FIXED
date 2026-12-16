@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0F19"
+    android:orientation="vertical">
+
+    <!-- Top Fast Action Bar -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#111827"
+        android:padding="5dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_import_zip"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="📥 Import ZIP"
+                android:textSize="11sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_push_all_zip"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginStart="4dp"
+                android:backgroundTint="#6366F1"
+                android:text="⬆ Push Update"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_auto_fix"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginStart="4dp"
+                android:text="✨ AI Fix"
+                android:textSize="11sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_add_dep"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginStart="4dp"
+                android:text="📚 +Gradle Lib"
+                android:textColor="#38BDF8"
+                android:textSize="11sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_xml_preview"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginStart="4dp"
+                android:text="👁 XML UI"
+                android:textColor="#FACC15"
+                android:textSize="11sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_qr_share"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginStart="4dp"
+                android:text="📱 QR Install"
+                android:textSize="11sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_toggle_desktop_mode"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginStart="4dp"
+                android:text="🖥 3-Pane"
+                android:textColor="#E2E8F0"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Mobile Mode Pane Switcher -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tab_ide_panes"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:background="#1E293B"
+        app:tabIndicatorColor="#6366F1"
+        app:tabSelectedTextColor="#FFFFFF"
+        app:tabTextColor="#94A3B8">
+        <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📁 Files" />
+        <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📝 Code IDE" />
+        <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🚀 PlayStore &amp; CI" />
+    </com.google.android.material.tabs.TabLayout>
+
+    <!-- Main 3-Pane Computer Workspace -->
+    <LinearLayout
+        android:id="@+id/ide_workspace_row"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <!-- PANE 1: EXPLORER + EXPORT TXT/ZIP -->
+        <LinearLayout
+            android:id="@+id/pane_explorer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#0F172A"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="PROJECT TREE" android:textColor="#94A3B8" android:textSize="11sp" android:textStyle="bold" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_new_file" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="32dp" android:text="+ File" android:textSize="11sp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_delete_file" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="32dp" android:text="🗑 Del" android:textColor="#EF4444" android:textSize="11sp" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/et_filter_tree"
+                android:layout_width="match_parent"
+                android:layout_height="34dp"
+                android:layout_marginBottom="4dp"
+                android:background="#1E293B"
+                android:hint="Search files..."
+                android:paddingHorizontal="8dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:textSize="12sp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_project_tree"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_export_zip_btn" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:text="📦 Export ZIP" android:textSize="11sp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_export_txt_btn" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginStart="4dp" android:layout_weight="1" android:text="📄 Export TXT" android:textColor="#E2E8F0" android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- PANE 2: FAST CODE EDITOR + QUICK SYMBOL BAR + LIVE CONSOLE -->
+        <LinearLayout
+            android:id="@+id/pane_editor"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#0B0F19"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <com.google.android.material.tabs.TabLayout
+                android:id="@+id/tab_open_files"
+                android:layout_width="match_parent"
+                android:layout_height="32dp"
+                android:background="#111827"
+                app:tabIndicatorColor="#38BDF8"
+                app:tabMode="scrollable"
+                app:tabSelectedTextColor="#38BDF8"
+                app:tabTextColor="#94A3B8" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="32dp"
+                android:background="#1E293B"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="8dp">
+                <TextView android:id="@+id/tv_active_filename" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:ellipsize="start" android:singleLine="true" android:text="MainActivity.java" android:textColor="#38BDF8" android:textSize="11sp" android:textStyle="bold" />
+                <TextView android:id="@+id/btn_find_replace" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="6dp" android:text="🔎" />
+                <TextView android:id="@+id/tv_error_badge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="#10B981" android:paddingHorizontal="6dp" android:paddingVertical="1dp" android:text="0 Errors ✓" android:textColor="#000000" android:textSize="10sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Quick Mobile Coding Symbol Bar -->
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="30dp" android:background="#0F172A" android:scrollbars="none">
+                <LinearLayout android:id="@+id/symbol_bar_container" android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="4dp" />
+            </HorizontalScrollView>
+
+            <com.myappbuilder.ui.custom.LineNumberEditText
+                android:id="@+id/et_ide_code"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1.5"
+                android:background="#0B0F19"
+                android:gravity="top|start"
+                android:inputType="textMultiLine|textNoSuggestions"
+                android:textColor="#E2E8F0"
+                android:textSize="12sp"
+                android:typeface="monospace" />
+
+            <!-- Bottom Console: Problems | CI Logs | Commits -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.85"
+                android:background="#090D16"
+                android:orientation="vertical"
+                android:padding="6dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:id="@+id/btn_tab_problems" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⚠ Problems" android:textColor="#F59E0B" android:textSize="11sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/btn_tab_cilogs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="&gt;_ CI Logs" android:textColor="#38BDF8" android:textSize="11sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/btn_tab_commits" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="🕒 Commits" android:textColor="#C084FC" android:textSize="11sp" android:textStyle="bold" />
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv_gh_logs" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="3dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- PANE 3: PLAY STORE RELEASE KEY + IN-PLACE UPDATE + REPO CI -->
+        <ScrollView
+            android:id="@+id/pane_build"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#111827"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="GitHub Repository" android:textColor="#94A3B8" android:textSize="12sp" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btn_create_new_repo" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="wrap_content" android:layout_height="34dp" android:text="+ New Repo" android:textSize="11sp" />
+                </LinearLayout>
+
+                <Spinner android:id="@+id/sp_user_repos" android:layout_width="match_parent" android:layout_height="38dp" android:layout_marginTop="4dp" android:background="#1E293B" />
+                <EditText android:id="@+id/et_gh_repo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:background="#1E293B" android:hint="owner/repo" android:padding="8dp" android:textColor="#FFFFFF" android:textSize="12sp" />
+
+                <!-- Play Store Signing & In-Place Update Card -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    app:cardBackgroundColor="#1E293B"
+                    app:cardCornerRadius="10dp"
+                    app:strokeColor="#10B981"
+                    app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="10dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔐 Play Store Keystore &amp; No-Uninstall Update" android:textColor="#10B981" android:textSize="12sp" android:textStyle="bold" />
+                        <EditText android:id="@+id/et_ps_pkg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:background="#0F172A" android:hint="Package ID (com.yourname.app)" android:padding="6dp" android:text="com.myappbuilder.release" android:textColor="#FFFFFF" android:textSize="12sp" />
+                        <TextView android:id="@+id/tv_ps_version_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Version: 1.0.0 (Code: 1) • Key: playstore_release_key" android:textColor="#CBD5E1" android:textSize="11sp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btn_bump_update_ci"
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_marginTop="6dp"
+                            android:backgroundTint="#10B981"
+                            android:text="🔄 Push Update (+1 Version, Same Key)"
+                            android:textColor="#000000"
+                            android:textSize="11sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_load_repo_tree" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="8dp" android:text="⬇ Pull &amp; Sync Repo Files" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_wipe_old_repo" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="6dp" android:text="💣 Wipe All Old Code in Repo" android:textColor="#EF4444" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_import_and_push_zip" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="6dp" android:backgroundTint="#8B5CF6" android:text="📥 Import ZIP &amp; Upload to Repo" android:textColor="#FFFFFF" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_gh_start" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="6dp" android:backgroundTint="#6366F1" android:text="🚀 Trigger PlayStore APK + AAB Build" android:textColor="#FFFFFF" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_fetch_ci_status" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="6dp" android:text="📋 View Live CI Logs &amp; Errors" android:textColor="#38BDF8" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_download_ci_apk" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="6dp" android:backgroundTint="#F59E0B" android:text="📦 Download &amp; Install APK + QR" android:textColor="#000000" />
+
+                <TextView android:id="@+id/tv_ci_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="ⓘ Same Keystore + Higher versionCode = Update without uninstalling old app." android:textColor="#94A3B8" android:textSize="11sp" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>
