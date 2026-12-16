@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/screen_padding">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView android:id="@+id/tv_settings_header" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Developer Profile" android:textSize="20sp" android:textStyle="bold" />
+        <EditText android:id="@+id/et_set_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Full Name" />
+        <EditText android:id="@+id/et_set_email" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Email Address" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/sw_set_dark" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Dark Theme" />
+        <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/sw_set_notif" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Build Notifications" />
+        <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/sw_set_autosave" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Auto-save Code Editor" />
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/btn_set_save" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Save Settings" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btn_set_logout" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Logout" />
+    </LinearLayout>
+</ScrollView>
