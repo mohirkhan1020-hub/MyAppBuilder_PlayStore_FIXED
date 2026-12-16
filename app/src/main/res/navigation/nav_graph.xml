@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_dashboard">
+
+    <fragment android:id="@+id/nav_dashboard" android:name="com.myappbuilder.ui.fragments.DashboardFragment" android:label="Dashboard" />
+    <fragment android:id="@+id/nav_quickstart" android:name="com.myappbuilder.ui.fragments.QuickStartFragment" android:label="Quick Start" />
+    <fragment android:id="@+id/nav_projects" android:name="com.myappbuilder.ui.fragments.MyProjectsFragment" android:label="My Projects" />
+    <fragment android:id="@+id/nav_templates" android:name="com.myappbuilder.ui.fragments.TemplatesFragment" android:label="Templates" />
+    <fragment android:id="@+id/nav_editor" android:name="com.myappbuilder.ui.fragments.CodeEditorFragment" android:label="Code Editor" />
+    <fragment android:id="@+id/nav_preview" android:name="com.myappbuilder.ui.fragments.PreviewFragment" android:label="Device Preview" />
+    <fragment android:id="@+id/nav_web2app" android:name="com.myappbuilder.ui.fragments.WebsiteToAppFragment" android:label="Website to App" />
+    <fragment android:id="@+id/nav_build_apk" android:name="com.myappbuilder.ui.fragments.BuildApkFragment" android:label="Build APK" />
+    <fragment android:id="@+id/nav_github_build" android:name="com.myappbuilder.ui.fragments.GitHubBuildFragment" android:label="GitHub Build" />
+    <fragment android:id="@+id/nav_wallet" android:name="com.myappbuilder.ui.fragments.WalletFragment" android:label="Wallet" />
+    <fragment android:id="@+id/nav_subscription" android:name="com.myappbuilder.ui.fragments.SubscriptionFragment" android:label="Subscription" />
+    <fragment android:id="@+id/nav_payments" android:name="com.myappbuilder.ui.fragments.PaymentsHistoryFragment" android:label="Payments History" />
+    <fragment android:id="@+id/nav_push" android:name="com.myappbuilder.ui.fragments.PushNotificationsFragment" android:label="Push Notifications" />
+    <fragment android:id="@+id/nav_file_manager" android:name="com.myappbuilder.ui.fragments.FileManagerFragment" android:label="File Manager" />
+    <fragment android:id="@+id/nav_icon_library" android:name="com.myappbuilder.ui.fragments.IconLibraryFragment" android:label="Icon Library" />
+    <fragment android:id="@+id/nav_secure_converter" android:name="com.myappbuilder.ui.fragments.SecureConverterFragment" android:label="Secure Converter" />
+    <fragment android:id="@+id/nav_lab" android:name="com.myappbuilder.ui.fragments.LabFragment" android:label="Community Lab" />
+    <fragment android:id="@+id/nav_settings" android:name="com.myappbuilder.ui.fragments.SettingsFragment" android:label="Settings" />
+    <fragment android:id="@+id/nav_help" android:name="com.myappbuilder.ui.fragments.HelpDocsFragment" android:label="Help &amp; Documentation" />
+    <fragment android:id="@+id/nav_guide_detail" android:name="com.myappbuilder.ui.fragments.GuideDetailFragment" android:label="Guide Details" />
+    <fragment android:id="@+id/nav_privacy" android:name="com.myappbuilder.ui.fragments.PrivacyPolicyFragment" android:label="Privacy Policy" />
+    <fragment android:id="@+id/nav_support" android:name="com.myappbuilder.ui.fragments.SupportFragment" android:label="Support" />
+</navigation>
