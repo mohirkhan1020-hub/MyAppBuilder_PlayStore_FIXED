@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyAppBuilder</string>
+    <string name="privacy_body">
+        1. Source Code &amp; Project Privacy\n
+        All HTML, CSS, JavaScript, and Android project configurations created inside MyAppBuilder are stored locally in your encrypted Room database. Admins cannot view private projects unless you explicitly publish them to the Community Lab.\n\n
+        2. Signing Keystores &amp; AES-256-GCM\n
+        Keystore files (.jks) and passphrases remain on your local storage. Back up your keystore securely before uninstalling the app.\n\n
+        3. Payments &amp; Wallet Records\n
+        Transaction IDs (TrxID) from bKash, Nagad, or Card gateways are stored solely for wallet balance verification and receipt history.
+    </string>
+</resources>
