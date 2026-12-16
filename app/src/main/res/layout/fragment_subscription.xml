@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/screen_padding">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Starter (Free) — ৳0" android:textSize="18sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="✓ Unlimited WebView &amp; HTML Apps\n✓ Standard APK/AAB Builds\n✓ GitHub Actions Gradle Builds" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:strokeColor="@color/pro_gold" app:strokeWidth="2dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <com.google.android.material.chip.Chip style="@style/ProChipStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PRO PLAN" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MyAppBuilder Pro — ৳990 / month" android:textSize="20sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="✓ Everything in Free\n✓ AES-256-GCM Asset Encryption\n✓ Passphrase App Lock\n✓ Firebase Push Notifications\n✓ AdMob Banner &amp; Interstitial Ads" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_upgrade_pro_now" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:backgroundTint="@color/pro_gold" android:text="Upgrade to Pro" android:textColor="@android:color/black" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>
