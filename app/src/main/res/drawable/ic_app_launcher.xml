@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path android:pathData="M24,8 L84,8 A16,16 0 0,1 100,24 L100,84 A16,16 0 0,1 84,100 L24,100 A16,16 0 0,1 8,84 L8,24 A16,16 0 0,1 24,8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="100"
+                android:endY="100"
+                android:startX="8"
+                android:startY="8"
+                android:type="linear">
+                <item android:color="#4F46E5" android:offset="0.0" />
+                <item android:color="#7C3AED" android:offset="0.55" />
+                <item android:color="#06B6D4" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Glow Ring -->
+    <path
+        android:fillColor="#18FFFFFF"
+        android:pathData="M54,18 A36,36 0 1,1 53.99,18 Z" />
+
+    <!-- Left Code Bracket < -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,38 L26,54 L42,70 L46.5,65.5 L35,54 L46.5,42.5 Z" />
+
+    <!-- Right Code Bracket > -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66,38 L82,54 L66,70 L61.5,65.5 L73,54 L61.5,42.5 Z" />
+
+    <!-- Center Lightning Slash / -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M58,34 L47,55 L55,55 L50,74 L62,52 L54,52 Z" />
+</vector>
