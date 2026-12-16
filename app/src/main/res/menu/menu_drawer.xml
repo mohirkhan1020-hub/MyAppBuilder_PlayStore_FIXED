@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_dashboard" android:icon="@drawable/ic_vector_default" android:title="Dashboard" />
+        <item android:id="@+id/nav_quickstart" android:icon="@drawable/ic_android" android:title="Quick Start (4 Steps)" />
+        <item android:id="@+id/nav_projects" android:icon="@drawable/ic_folder" android:title="My Projects" />
+        <item android:id="@+id/nav_templates" android:icon="@drawable/ic_vector_default" android:title="Templates" />
+        <item android:id="@+id/nav_editor" android:icon="@drawable/ic_code" android:title="Code Editor" />
+        <item android:id="@+id/nav_preview" android:icon="@drawable/ic_vector_default" android:title="Preview" />
+        <item android:id="@+id/nav_web2app" android:icon="@drawable/ic_globe" android:title="Website-to-App" />
+        <item android:id="@+id/nav_build_apk" android:icon="@drawable/ic_android" android:title="Build APK" />
+        <item android:id="@+id/nav_github_build" android:icon="@drawable/ic_code" android:title="GitHub Build" />
+        <item android:id="@+id/nav_wallet" android:icon="@drawable/ic_wallet" android:title="Wallet" />
+        <item android:id="@+id/nav_subscription" android:icon="@drawable/ic_crown" android:title="Subscription (PRO)" />
+        <item android:id="@+id/nav_payments" android:icon="@drawable/ic_wallet" android:title="Payments History" />
+        <item android:id="@+id/nav_push" android:icon="@drawable/ic_bell" android:title="Push Notifications (PRO)" />
+        <item android:id="@+id/nav_file_manager" android:icon="@drawable/ic_folder" android:title="File Manager" />
+        <item android:id="@+id/nav_icon_library" android:icon="@drawable/ic_search" android:title="Icon Library" />
+        <item android:id="@+id/nav_secure_converter" android:icon="@drawable/ic_lock" android:title="Secure Converter" />
+        <item android:id="@+id/nav_lab" android:icon="@drawable/ic_globe" android:title="Lab (Community)" />
+        <item android:id="@+id/nav_settings" android:icon="@drawable/ic_settings" android:title="Settings" />
+        <item android:id="@+id/nav_help" android:icon="@drawable/ic_search" android:title="Help &amp; Docs" />
+        <item android:id="@+id/nav_privacy" android:icon="@drawable/ic_lock" android:title="Privacy Policy" />
+        <item android:id="@+id/nav_support" android:icon="@drawable/ic_bell" android:title="Support" />
+    </group>
+</menu>
