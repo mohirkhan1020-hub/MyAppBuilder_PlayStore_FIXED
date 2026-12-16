@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="@dimen/screen_padding">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+            <EditText android:id="@+id/et_search_projects" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Search projects..." />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn_toggle_grid" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Grid/List" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/tv_empty_projects" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="32dp" android:text="No projects found. Tap + New Project to start!" android:visibility="gone" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv_projects" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/fab_new_project"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:text="+ New Project" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
