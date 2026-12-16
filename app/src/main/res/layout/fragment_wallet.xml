@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/screen_padding">
+
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/md_theme_primary" app:cardCornerRadius="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Wallet Balance" android:textColor="#E0E7FF" />
+            <TextView android:id="@+id/tv_wallet_bal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="৳ 1,250.00" android:textColor="@android:color/white" android:textSize="30sp" android:textStyle="bold" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <EditText android:id="@+id/et_wallet_amount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Amount (BDT)" android:inputType="number" />
+    <Spinner android:id="@+id/sp_wallet_method" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" />
+    <EditText android:id="@+id/et_wallet_trx" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Enter TrxID (e.g. 9X8Y7Z)" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/btn_wallet_submit" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Add Money" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Transaction History" android:textStyle="bold" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv_wallet_trx" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>
